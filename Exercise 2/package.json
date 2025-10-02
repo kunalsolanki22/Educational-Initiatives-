@@ -1,0 +1,31 @@
+{
+  "name": "mars-rover-simulator",
+  "version": "1.0.0",
+  "description": "A simulator for controlling a rover on a grid.",
+  "main": "src/main.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "jest": "^30.2.0",
+    "typescript": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/jest": "^26.0.0",
+    "@types/node": "^14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kunalsolanki22/mars-rover-simulator.git"
+  },
+  "keywords": [
+    "mars",
+    "rover",
+    "simulator",
+    "typescript"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
